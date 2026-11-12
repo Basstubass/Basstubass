@@ -1,0 +1,20 @@
+# コピーして config/profile.yaml を作成（.gitignore 済み。絶対に公開しないこと）
+last_name: 山田
+first_name: 太郎
+last_name_kana: ヤマダ
+first_name_kana: タロウ
+email: you@example.com
+tel: 090-1234-5678
+zip: 100-0001
+prefecture: 東京都
+city: 千代田区
+address1: 千代田1-1
+address2: ""            # 建物名・部屋番号
+birthday: 1995-01-30    # YYYY-MM-DD
+gender: 男性            # 男性 / 女性 / 回答しない
+job: 会社員
+
+apply:
+  daily_limit: 30            # 1日の自動送信上限
+  min_interval_sec: 20       # 送信間隔
+  skip_if_prohibited: true   # 規約に自動応募禁止の記載があればスキップ
